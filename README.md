@@ -64,14 +64,6 @@ A React + TypeScript implementation of an interactive workspace with draggable a
 - Responsive design adapts to different screen sizes
 - Uses standard CSS and React patterns
 
-### Common Issues
-1. **Blocks not saving**: Check browser localStorage support
-2. **Resize not working**: Ensure mouse events are not being blocked
-3. **Performance issues**: Try reducing the number of blocks or simplifying animations
-
-### Browser Support
-- **Minimum**: Chrome 60+, Firefox 60+, Safari 12+, Edge 79+
-- **Recommended**: Latest versions for best performance
 
 ## Example Use Cases
 
@@ -83,34 +75,6 @@ Perfect for:
 - Interactive presentations
 - Design systems
 
-## Customization Options
-
-### Modify Initial Layout
-```typescript
-const INITIAL_BLOCKS: Block[] = [
-  { id: 1, x: 50, y: 50, width: 400, height: 150, zIndex: 1, visible: true },
-  // Add more blocks or modify positions
-];
-```
-
-### Adjust Colors
-Edit the CSS gradient backgrounds in `InteractiveWorkspace.css`:
-```css
-.block:nth-child(1) {
-  background: linear-gradient(135deg, #your-color-1, #your-color-2);
-}
-```
-
-## Troubleshooting
-
-### Common Issues
-1. **Blocks not saving**: Check browser localStorage support
-2. **Resize not working**: Ensure mouse events are not being blocked
-3. **Performance issues**: Try reducing the number of blocks or simplifying animations
-
-### Browser Support
-- **Minimum**: Chrome 60+, Firefox 60+, Safari 12+, Edge 79+
-- **Recommended**: Latest versions for best performance
 
 ## Example Use Cases
 
